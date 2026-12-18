@@ -1,0 +1,1 @@
+{"name": "CI", "on": {"push": {"branches": ["main"]}, "pull_request": {}}, "jobs": {"placeholder": {"runs-on": "ubuntu-latest", "steps": [{"uses": "actions/checkout@v4"}, {"run": "echo Placeholder CI - replace with build, lint and test steps when the app code exists"}]}}}
