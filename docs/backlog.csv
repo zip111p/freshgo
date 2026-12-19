@@ -16,8 +16,8 @@ B-26,CI: coverage report and Docker Compose smoke job,"NFR-07, NFR-08",Must,Cove
 B-27,Midterm demo script and rehearsal,-,Must,Demo of the core scenario runs end to end twice without error,1,1.5,2,1.5,B-10,All,Sprint 1
 B-15,Tests for new endpoints; coverage at least 70%,NFR-07,Must,Coverage >= 70% in CI,5,8,14,8.5,B-06,Yelzhan Zhandos,Sprint 2-3
 B-16,"Security checks: security headers, login rate limit, dependency audit and secret scan in CI","NFR-04, NFR-05",Must,CI step fails on high vulnerability or secret; 6th login attempt in 1 min is refused,4,7,12,7.3,B-03,Yelzhan Zhandos,Sprint 3
-B-17,k6 performance test of the full order flow at 50 concurrent customers,NFR-01,Must,"p95 <= 500 ms, 0 failures, result stored in repo",3,5,9,5.3,B-08,Yelzhan Zhandos,Sprint 3
-B-18,"Deployment, secrets handling and timed reproducibility check",NFR-08,Must,Fresh machine runs the system in <= 30 min,4,7,12,7.3,B-26,Yelzhan Zhandos,Sprint 4
+B-17,k6 performance test of the full order flow at 50 concurrent customers,NFR-01,Should,"p95 <= 500 ms, 0 failures, result stored in repo",3,5,9,5.3,B-08,Yelzhan Zhandos,Deferred until velocity known
+B-18,"Deployment, secrets handling and timed reproducibility check",NFR-08,Should,Fresh machine runs the system in <= 30 min,4,7,12,7.3,B-26,Yelzhan Zhandos,Deferred until velocity known
 B-19,"Evaluation: scenario scripts, baseline sessions, survey, data collection and analysis (M1-M4)",NFR-02,Must,Data of >= 15 session participants (within-subject); analysis script in repo,10,16,26,16.7,"B-08, B-10","Issa Akhmet (lead), all",Sprint 3-5
 B-22,"Documentation, user guide, final package, defence preparation",-,Must,"README, user guide and report complete; each member rehearsed",8,12,20,12.7,all,All,Sprint 5-6
 B-14,Customer cancels own PLACED order,FR-15,Should,AT-17 passes,2,3,5,3.2,B-04,Yelzhan Zhandos,Deferred until velocity known
