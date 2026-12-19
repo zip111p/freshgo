@@ -1,0 +1,15 @@
+flowchart LR
+  C([Customer<br/>orders food and groceries]):::actor
+  M([Merchant<br/>manages catalogue and orders]):::actor
+  A([Administrator<br/>approves merchants]):::actor
+  FG[[FreshGo<br/>web ordering and order-management service]]:::sys
+  PAY[(Mock payment<br/>MVP only)]:::ext
+  NOT[(E-mail / Telegram<br/>stretch goal)]:::ext
+  C -->|browse, order, track| FG
+  M -->|catalogue, accept, update status| FG
+  A -->|approve merchants, view orders| FG
+  FG -.->|payment step, no real money| PAY
+  FG -.->|status notifications| NOT
+  classDef actor fill:#E8EEF5,stroke:#1F3A5F,color:#1F3A5F
+  classDef sys fill:#1F3A5F,stroke:#1F3A5F,color:#fff
+  classDef ext fill:#F3F3F3,stroke:#999,color:#333,stroke-dasharray: 4 3

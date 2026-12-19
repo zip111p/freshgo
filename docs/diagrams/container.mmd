@@ -1,0 +1,11 @@
+flowchart TB
+  subgraph Browser
+    SPA[React single-page app<br/>customer, merchant and admin screens]
+  end
+  subgraph Host["Docker Compose host (laptop, CI runner or VPS)"]
+    API[NestJS API container<br/>REST, validation, auth guard, orders module]
+    DB[(PostgreSQL container<br/>merchants, products, orders, order_items, sessions)]
+  end
+  SPA -->|HTTPS JSON, session cookie| API
+  API -->|SQL over TCP, pooled connections| DB
+  GH[GitHub Actions CI<br/>build, lint, tests with real PostgreSQL] -.->|runs on every pull request| API

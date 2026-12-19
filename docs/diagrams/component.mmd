@@ -1,0 +1,22 @@
+flowchart LR
+  subgraph NestJS["NestJS API (modular monolith)"]
+    OC[OrdersController<br/>implemented]:::done
+    OS[OrdersService<br/>implemented]:::done
+    SM[order-status<br/>state machine, implemented]:::done
+    DTO[DTO validation<br/>implemented]:::done
+    AUTH[AuthModule + RolesGuard<br/>planned, sprint 1]:::todo
+    CAT[CatalogueModule<br/>planned, sprint 1]:::todo
+    ADM[AdminModule<br/>planned, sprint 2]:::todo
+    POOL[DbModule<br/>pg pool, implemented]:::done
+  end
+  OC --> DTO
+  OC --> OS
+  OC -.-> AUTH
+  OS --> SM
+  OS --> POOL
+  CAT --> POOL
+  AUTH --> POOL
+  ADM --> POOL
+  POOL --> PG[(PostgreSQL)]
+  classDef done fill:#DDEFD9,stroke:#3C7A2E,color:#1d3d17
+  classDef todo fill:#FFF3D6,stroke:#B8860B,color:#4d3a05,stroke-dasharray: 4 3

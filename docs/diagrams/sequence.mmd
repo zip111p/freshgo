@@ -1,0 +1,23 @@
+sequenceDiagram
+  autonumber
+  participant U as Customer (React)
+  participant C as OrdersController
+  participant S as OrdersService
+  participant D as PostgreSQL
+  U->>C: POST /orders (merchantId, address, items)
+  C->>C: validate DTO, read identity
+  C->>S: placeOrder(actor, dto)
+  S->>D: BEGIN
+  S->>D: SELECT approved FROM merchants
+  loop each item, sorted by product id
+    S->>D: UPDATE products SET stock = stock - q WHERE stock >= q
+    D-->>S: 1 row (price) or 0 rows
+  end
+  alt every item reserved
+    S->>D: INSERT orders, order_items
+    S->>D: COMMIT
+    S-->>U: 201 PLACED, total
+  else some item short of stock
+    S->>D: ROLLBACK
+    S-->>U: 409 INSUFFICIENT_STOCK
+  end

@@ -1,0 +1,24 @@
+erDiagram
+  MERCHANTS ||--o{ PRODUCTS : sells
+  MERCHANTS ||--o{ ORDERS : receives
+  ORDERS ||--|{ ORDER_ITEMS : contains
+  PRODUCTS ||--o{ ORDER_ITEMS : "ordered as"
+  MERCHANTS { int id PK
+    text name
+    bool approved }
+  PRODUCTS { int id PK
+    int merchant_id FK
+    text name
+    int price_cents
+    int stock "CHECK stock >= 0" }
+  ORDERS { int id PK
+    int customer_id
+    int merchant_id FK
+    text status "7 allowed values"
+    int total_cents
+    text address
+    timestamptz created_at }
+  ORDER_ITEMS { int order_id PK, FK
+    int product_id PK, FK
+    int quantity "CHECK > 0"
+    int price_cents "price snapshot" }
