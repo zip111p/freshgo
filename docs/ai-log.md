@@ -2,7 +2,7 @@
 
 Course: CP 2026 Capstone Project (Astana IT University)
 Project: FreshGo - Food and Grocery Delivery Service (state exam)
-Team: Yelzhan Zhandos, Issa Akhmet
+Team: Yelzhan Zhandos, Issa Akhmet, Aron Davlyudov
 
 Rules (from the course syllabus): AI use must be disclosed. Record the tool, the purpose, the affected parts of the work, and key prompts. Verify all claims and references yourself. Undisclosed AI use gives 0 points for the assignment.
 
@@ -33,5 +33,5 @@ Rules (from the course syllabus): AI use must be disclosed. Record the tool, the
 - Tool: Claude (Anthropic), chat assistant with code execution, web search and browser access
 - Purpose: drafted the SRS, backlog, risk register, ADRs and plan; wrote the NestJS thin slice, tests and PoC runner; ran the tests and PoC; built the PA2 PDF; uploaded the repository files
 - Affected part of the work: all sections of PA2; backend/, poc/, docs/ and .github/workflows/ci.yml
-- Key prompt (short): make ready-to-submit reports for both assignments following the Moodle criteria; black and white; team of two; state exam
+- Key prompt (short): make ready-to-submit reports for both assignments following the Moodle criteria; black and white; team of three; state exam
 - How the output was verified or changed: 23 tests passed in 3 consecutive local runs; type check passed; PoC results copied by script from poc/results/results.json; ISO 29148, ISO 42010, Law 94-V and the PostgreSQL isolation documentation were checked on the web. Effort estimates, risk probabilities, capacity and roles are AI-proposed and must be confirmed by the team. GitHub Actions did not run on 2026-12-20 because the account is locked for a billing issue.

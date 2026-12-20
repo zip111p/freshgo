@@ -7,22 +7,22 @@ B-03,"Authentication (register, login, logout), password hashing, sessions, Role
 B-06,"Catalogue API: public browse and search, merchant create/edit/hide","FR-02, FR-03",Must,"AT-13 passes; search result time < 200 ms for 1,000 items",5,8,14,8.5,B-03,Yelzhan Zhandos,"Sprint 1 (read-only part), sprint 2"
 B-07,"React skeleton: routing, API client, login page",FR-01,Must,Login works against the real API; routes guarded by role,3,4,5,4.0,B-03,Issa Akhmet,Sprint 1
 B-08,"Customer UI: catalogue, cart, checkout with address and phone","FR-03, FR-04, FR-05",Must,AT-14 passes; keyboard-only checkout possible,8,12,20,12.7,"B-06, B-07",Issa Akhmet,"Sprint 1 (minimal order screen), sprint 2"
-B-09,Customer order history and status page,FR-10,Should,Customer sees own orders; foreign order gives 403 page,3,5,8,5.2,"B-04, B-07",Issa Akhmet,Deferred until velocity known
+B-09,Customer order history and status page,FR-10,Must,Customer sees own orders; foreign order gives 403 page,3,5,8,5.2,"B-04, B-07",Issa Akhmet,Sprint 2
 B-10,Merchant order dashboard with status buttons,"FR-08, FR-09",Must,AT-15 passes; illegal transition buttons are disabled,5,8,14,8.5,"B-05, B-07",Issa Akhmet,"Sprint 1 (minimal list and accept), sprint 2"
-B-11,Merchant catalogue UI,FR-02,Should,Merchant creates and hides an item in the browser,4,6,10,6.3,"B-06, B-07",Issa Akhmet,Deferred until velocity known
-B-12,Admin: approve merchants (API only; screen deferred),FR-12,Must,AT-16 passes,2,3,5,3.2,"B-03, B-07",Yelzhan Zhandos,Sprint 2
-B-25,"Seed data and core-scenario API test (customer orders, merchant accepts, customer sees ACCEPTED)","FR-07, FR-09, FR-10",Must,One automated test runs the whole scenario against PostgreSQL,3,4,5,4.0,B-03,Issa Akhmet,Sprint 3
-B-26,CI: coverage report and Docker Compose smoke job,"NFR-07, NFR-08",Must,Coverage printed in CI; compose job (PostgreSQL 16) returns health OK,1.5,2,2.5,2.0,B-01,Yelzhan Zhandos,Sprint 3
+B-11,Merchant catalogue UI,FR-02,Must,Merchant creates and hides an item in the browser,4,6,10,6.3,"B-06, B-07",Issa Akhmet,Sprint 2
+B-12,Admin: approve merchants (API and screen),FR-12,Must,AT-16 passes,3,5,8,5.2,"B-03, B-07",Yelzhan Zhandos,Sprint 2
+B-25,"Seed data and core-scenario API test (customer orders, merchant accepts, customer sees ACCEPTED)","FR-07, FR-09, FR-10",Must,One automated test runs the whole scenario against PostgreSQL,3,4,5,4.0,B-03,Aron Davlyudov,Sprint 1
+B-26,CI: coverage report and Docker Compose smoke job,"NFR-07, NFR-08",Must,Coverage printed in CI; compose job (PostgreSQL 16) returns health OK,1.5,2,2.5,2.0,B-01,Aron Davlyudov,Sprint 1
 B-27,Midterm demo script and rehearsal,-,Must,Demo of the core scenario runs end to end twice without error,1,1.5,2,1.5,B-10,All,Sprint 1
-B-15,Tests for new endpoints; coverage at least 70%,NFR-07,Must,Coverage >= 70% in CI,5,8,14,8.5,B-06,Yelzhan Zhandos,Sprint 2-3
-B-16,"Security checks: security headers, login rate limit, dependency audit and secret scan in CI","NFR-04, NFR-05",Must,CI step fails on high vulnerability or secret; 6th login attempt in 1 min is refused,4,7,12,7.3,B-03,Yelzhan Zhandos,Sprint 3
-B-17,k6 performance test of the full order flow at 50 concurrent customers,NFR-01,Should,"p95 <= 500 ms, 0 failures, result stored in repo",3,5,9,5.3,B-08,Yelzhan Zhandos,Deferred until velocity known
-B-18,"Deployment, secrets handling and timed reproducibility check",NFR-08,Should,Fresh machine runs the system in <= 30 min,4,7,12,7.3,B-26,Yelzhan Zhandos,Deferred until velocity known
+B-15,Tests for new endpoints; coverage at least 70%,NFR-07,Must,Coverage >= 70% in CI,5,8,14,8.5,B-06,Aron Davlyudov,Sprint 2-3
+B-16,"Security checks: security headers, login rate limit, dependency audit and secret scan in CI","NFR-04, NFR-05",Must,CI step fails on high vulnerability or secret; 6th login attempt in 1 min is refused,4,7,12,7.3,B-03,Aron Davlyudov,Sprint 3
+B-17,k6 performance test of the full order flow at 50 concurrent customers,NFR-01,Must,"p95 <= 500 ms, 0 failures, result stored in repo",3,5,9,5.3,B-08,Aron Davlyudov,Sprint 3
+B-18,"Deployment, secrets handling and timed reproducibility check",NFR-08,Must,Fresh machine runs the system in <= 30 min,4,7,12,7.3,B-26,Aron Davlyudov,Sprint 4
 B-19,"Evaluation: scenario scripts, baseline sessions, survey, data collection and analysis (M1-M4)",NFR-02,Must,Data of >= 15 session participants (within-subject); analysis script in repo,10,16,26,16.7,"B-08, B-10","Issa Akhmet (lead), all",Sprint 3-5
 B-22,"Documentation, user guide, final package, defence preparation",-,Must,"README, user guide and report complete; each member rehearsed",8,12,20,12.7,all,All,Sprint 5-6
 B-14,Customer cancels own PLACED order,FR-15,Should,AT-17 passes,2,3,5,3.2,B-04,Yelzhan Zhandos,Deferred until velocity known
 B-13,Mock payment and cash on delivery,FR-06,Should,Both methods create an order; no external call,2,4,7,4.2,B-08,Yelzhan Zhandos,Deferred until velocity known
 B-24,"Privacy: consent checkbox, minimal data, account deletion",NFR-06,Should,AT-19 passes,4,6,10,6.3,B-03,Yelzhan Zhandos,Deferred until velocity known
 B-23,Accessibility pass (WCAG 2.2 AA) on main flows,NFR-09,Should,No critical violations in automated check,3,5,9,5.3,B-08,Issa Akhmet,Deferred until velocity known
-B-20,E-mail or Telegram notifications,FR-14,Could,Exactly one notification per status change,4,7,12,7.3,B-10,Issa Akhmet,Deferred
+B-20,E-mail or Telegram notifications,FR-14,Could,Exactly one notification per status change,4,7,12,7.3,B-10,Aron Davlyudov,Deferred
 B-21,Merchant statistics,FR-13,Could,Figures equal SQL result,3,5,8,5.2,B-10,Issa Akhmet,Deferred
