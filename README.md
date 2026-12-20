@@ -1,6 +1,6 @@
 # FreshGo - Food and Grocery Delivery Service
 
-Capstone Project (CP 2026, Astana IT University, 6B06102 Software Engineering). Team: Yelzhan Zhandos, Issa Akhmet.
+Capstone Project (CP 2026, Astana IT University, 6B06102 Software Engineering). Team: Yelzhan Zhandos, Issa Akhmet, Aron Davlyudov.
 Instructor: Gulnaz Zunimova. The project is carried out for the state exam.
 
 FreshGo is a direct ordering and delivery-management web service for small local merchants in Astana. Planned stack: React, NestJS, PostgreSQL, Docker, GitHub Actions.
