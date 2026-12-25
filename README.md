@@ -1,9 +1,11 @@
-# FreshGo - Food and Grocery Delivery Service
+# FreshGo
+
+**Project topic:** Development of FreshGo, a direct-ordering web service for small merchants in Astana, using React, NestJS and PostgreSQL
 
 Capstone Project (CP 2026, Astana IT University, 6B06102 Software Engineering). Team: Yelzhan Zhandos, Issa Akhmet, Aron Davlyudov.
 Instructor: Gulnaz Zunimova. The project is carried out for the state exam.
 
-FreshGo is a direct ordering and delivery-management web service for small local merchants in Astana. Planned stack: React, NestJS, PostgreSQL, Docker, GitHub Actions.
+FreshGo lets customers order food and groceries directly from small local merchants in Astana. Stack: React (planned), NestJS, PostgreSQL, Docker, GitHub Actions.
 
 ## Status (Assignment 2)
 | Part | State |
