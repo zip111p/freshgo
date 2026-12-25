@@ -1,7 +1,7 @@
 # AI Use Log
 
 Course: CP 2026 Capstone Project (Astana IT University)
-Project: FreshGo - Food and Grocery Delivery Service (state exam)
+Project topic: Development of FreshGo, a direct-ordering web service for small merchants in Astana, using React, NestJS and PostgreSQL (state exam)
 Team: Yelzhan Zhandos, Issa Akhmet, Aron Davlyudov
 
 Rules (from the course syllabus): AI use must be disclosed. Record the tool, the purpose, the affected parts of the work, and key prompts. Verify all claims and references yourself. Undisclosed AI use gives 0 points for the assignment.
